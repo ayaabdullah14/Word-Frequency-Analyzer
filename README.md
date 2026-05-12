@@ -1,13 +1,13 @@
 # Word Frequency Analyzer
 
-![Language](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
-![Data Structures](https://img.shields.io/badge/Data%20Structures-AVL%20Tree%20%7C%20Hash%20Table-blueviolet?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Complete-success?style=flat-square)
+
 
 A C program that reads a text file and performs word frequency analysis using a dual data structure approach — combining an AVL Tree for sorted storage with a Hash Table for fast lookups. Developed as a Data Structures course project at Birzeit University.
 
 ---
-
+![Language](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-AVL%20Tree%20%7C%20Hash%20Table-blueviolet?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Complete-success?style=flat-square)
 ## Table of Contents
 
 - [Overview](#overview)
